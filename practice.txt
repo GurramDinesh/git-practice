@@ -1,1 +1,2 @@
 Hello! I am learning Git and GitHub. 
+I successfully connected Git with GitHub. 
